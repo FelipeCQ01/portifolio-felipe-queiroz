@@ -1,0 +1,96 @@
+// Todo o conteúdo do site E do currículo (/curriculo) sai deste arquivo.
+
+export const perfil = {
+  nome: 'Felipe Costa Queiroz',
+  objetivo: 'Desenvolvedor Back-end Júnior',
+  stack: ['PHP', 'MySQL', 'JavaScript'],
+  local: 'Santa Teresa, Rio de Janeiro',
+  email: 'felipcoqueiroz@gmail.com',
+  linkedin: 'linkedin.com/in/felipe-costa-queiroz',
+  github: 'github.com/FelipeCQ01',
+  // O telefone fica de fora de propósito: este arquivo vai para o GitHub.
+  // No currículo, ele entra pelo endereço: /curriculo?tel=21999999999
+
+  resumoCurriculo:
+    'Técnico em Informática em formação (conclusão em dez. 2026), com foco em desenvolvimento back-end em PHP e MySQL. Atuo na área de TI desde março de 2025 e fui efetivado como auxiliar técnico após o estágio. Trago da assistência técnica a prática de diagnosticar problemas, priorizar demandas e documentar soluções. Inglês avançado. Busco minha primeira oportunidade como desenvolvedor júnior e pretendo ingressar no ensino superior para seguir carreira na área.',
+}
+
+export const experiencias = [
+  {
+    cargo: 'Auxiliar técnico',
+    empresa: 'Apnetworks',
+    periodo: 'jun. 2026 – atual',
+    nota: 'Efetivado após o estágio',
+    itens: [
+      'Faço a triagem de 12 a 18 equipamentos por semana e priorizo os reparos mais urgentes.',
+      'Diagnostico falhas e recupero máquinas que seriam substituídas, reduzindo a troca de equipamentos.',
+      'Faço manutenção de impressoras e notebooks, com devolução no mesmo dia.',
+      'Mantenho a documentação técnica e o inventário de equipamentos.',
+    ],
+  },
+  {
+    cargo: 'Estagiário de suporte de informática',
+    empresa: 'Apnetworks',
+    periodo: 'mar. 2025 – jun. 2026',
+    itens: [
+      'Abri e acompanhei tickets de suporte técnico.',
+      'Dei suporte a sistemas Windows e Linux, com instalação, configuração e atualização de software.',
+      'Formatei computadores, fiz backup de dados e configurei periféricos.',
+    ],
+  },
+]
+
+export const formacao = {
+  curso: 'Técnico em Informática',
+  foco: 'Foco em programação',
+  instituicao: 'Colégio Santo Inácio, Rio de Janeiro',
+  periodo: 'fev. 2025 – dez. 2026',
+  disciplinas: [
+    'Lógica de programação',
+    'Programação web',
+    'Desenvolvimento back-end',
+    'Desenvolvimento front-end',
+    'Banco de dados',
+    'Desenvolvimento de sistemas',
+  ],
+}
+
+export const habilidades = [
+  { grupo: 'Linguagens', itens: ['PHP', 'JavaScript', 'SQL'] },
+  { grupo: 'Banco de dados', itens: ['MySQL'] },
+  { grupo: 'Ferramentas', itens: ['Git', 'Pacote Office'] },
+  { grupo: 'Sistemas', itens: ['Windows', 'Linux'] },
+  {
+    grupo: 'Infraestrutura',
+    itens: ['Diagnóstico de hardware e software', 'backup de dados', 'redes (básico)', 'segurança da informação (básico)'],
+  },
+  { grupo: 'Idiomas', itens: ['Inglês avançado'] },
+]
+
+export const paralelos = [
+  {
+    bancada: 'Triagem de equipamentos',
+    codigo: 'Entender o que é urgente antes de sair resolvendo.',
+  },
+  {
+    bancada: 'Diagnóstico de falhas',
+    codigo: 'Reproduzir o erro, isolar a causa e só então corrigir.',
+  },
+  {
+    bancada: 'Tickets e documentação',
+    codigo: 'Registrar o que foi feito para a próxima pessoa não começar do zero.',
+  },
+]
+
+// Para adicionar um projeto, copie um bloco { ... } e troque os dados.
+// Com noCurriculo: true, ele também aparece no currículo.
+export const projetos = [
+  {
+    nome: 'Este portfólio',
+    descricao:
+      'Site em React, empacotado em uma imagem Docker e servido pelo Nginx. O currículo é gerado a partir dos mesmos dados da página.',
+    tecnologias: ['React', 'Vite', 'Docker', 'Nginx'],
+    link: 'https://github.com/FelipeCQ01/portifolio-felipe-queiroz',
+    noCurriculo: false,
+  },
+]
