@@ -33,3 +33,7 @@ Os dados do site e do currículo ficam em `src/data/perfil.ts`. Alguns textos de
 3. Salve como `public/curriculo-felipe-queiroz.pdf` e rode o build de novo.
 
 Para a versão com telefone, abra `/curriculo?tel=` seguido do DDD e do número. Não salve essa versão em `public`, porque ela iria para o GitHub.
+
+## Publicar na Vercel
+
+Importe este repositório em vercel.com e clique em **Deploy**. O `vercel.json` já tem a configuração necessária, e cada `git push` na `main` atualiza o site.
