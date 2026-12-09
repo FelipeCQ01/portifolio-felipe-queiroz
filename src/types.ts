@@ -4,6 +4,7 @@ export interface Perfil {
   stack: string[]
   local: string
   email: string
+  telefone?: string
   linkedin: string
   github: string
   site: string

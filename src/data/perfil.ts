@@ -8,11 +8,12 @@ export const perfil: Perfil = {
   stack: ['PHP', 'Laravel', 'MySQL'],
   local: 'Santa Teresa, Rio de Janeiro',
   email: 'felipcoqueiroz@gmail.com',
+  // O número não fica no código, porque este repositório é público.
+  // Ele vem do arquivo .env no computador e das configurações do projeto na Vercel.
+  telefone: import.meta.env.VITE_TELEFONE,
   linkedin: 'linkedin.com/in/felipe-costa-queiroz',
   github: 'github.com/FelipeCQ01',
   site: 'felipe-queiroz-dev.vercel.app',
-  // O telefone fica de fora de propósito: este arquivo vai para o GitHub.
-  // No currículo, ele entra pelo endereço: /curriculo?tel=21999999999
 
   resumoCurriculo:
     'Técnico em Informática formado pelo Colégio Santo Inácio, com foco em desenvolvimento back-end em PHP, Laravel e MySQL. Atuo na área de TI desde março de 2025 e fui efetivado como auxiliar técnico após o estágio. Trago da assistência técnica a prática de diagnosticar problemas, priorizar demandas e documentar soluções. Busco minha primeira oportunidade como desenvolvedor júnior e pretendo cursar o ensino superior na área.',

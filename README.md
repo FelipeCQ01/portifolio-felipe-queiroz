@@ -34,7 +34,17 @@ Os dados do site e do currículo ficam em `src/data/perfil.ts`. Alguns textos de
 2. Abra http://localhost:8080/curriculo e clique em **Salvar em PDF**.
 3. Salve como `public/curriculo-felipe-queiroz.pdf` e rode o build de novo.
 
-Para a versão com telefone, abra `/curriculo?tel=` seguido do DDD e do número. Não salve essa versão em `public`, porque ela iria para o GitHub.
+A versão para enviar a vagas, com telefone, sai de `/curriculo?telefone`. Não salve essa versão em `public`, porque ela iria para o GitHub.
+
+## Telefone
+
+O número não fica no código. Para o WhatsApp aparecer no site, crie um arquivo `.env` na raiz do projeto:
+
+```env
+VITE_TELEFONE="+55 (21) 90000-0000"
+```
+
+Na Vercel, a mesma variável fica em **Settings > Environment Variables**. Sem ela, o site funciona, mas não mostra o WhatsApp.
 
 ## Publicação
 

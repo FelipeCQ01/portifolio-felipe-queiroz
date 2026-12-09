@@ -5,6 +5,9 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
+# O telefone vem de fora, pelo docker-compose.yml, para não ficar no repositório.
+ARG VITE_TELEFONE
+ENV VITE_TELEFONE=$VITE_TELEFONE
 RUN npm run build
 
 # Etapa 2: a imagem final tem só o Nginx e o site pronto, sem Node.

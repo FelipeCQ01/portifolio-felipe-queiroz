@@ -1,10 +1,6 @@
 import { useEffect, type ReactNode } from 'react'
 import { experiencias, formacao, habilidades, perfil, projetos } from './data/perfil'
-
-function formatarTelefone(valor: string | null) {
-  const n = (valor ?? '').replace(/\D/g, '')
-  return n.length === 11 ? `(${n.slice(0, 2)}) ${n.slice(2, 7)}-${n.slice(7)}` : null
-}
+import { linkWhatsapp } from './whatsapp'
 
 function Bloco({ titulo, children }: { titulo: string; children: ReactNode }) {
   return (
@@ -27,7 +23,9 @@ function TituloComPeriodo({ titulo, periodo }: { titulo: string; periodo: string
 const contato = 'flex flex-wrap gap-x-[5mm] gap-y-[0.5mm] text-[9.5pt] text-cv-suave'
 
 export default function Curriculo() {
-  const telefone = formatarTelefone(new URLSearchParams(window.location.search).get('tel'))
+  // O PDF de public/ vai para o GitHub, então o telefone só entra em /curriculo?telefone
+  const comTelefone = new URLSearchParams(window.location.search).has('telefone')
+  const telefone = comTelefone ? perfil.telefone : undefined
   const destaques = projetos.filter((p) => p.noCurriculo)
 
   useEffect(() => {
@@ -50,7 +48,7 @@ export default function Curriculo() {
           <p className="mt-[1.5mm] text-[12pt] font-bold text-vinho">{perfil.objetivo} | {perfil.stack.join(', ')}</p>
           <p className={`${contato} mt-[2.5mm]`}>
             <span>{perfil.local}</span>
-            {telefone && <span>{telefone}</span>}
+            {telefone && <a href={linkWhatsapp(telefone)}>{telefone}</a>}
             <a href={`mailto:${perfil.email}`}>{perfil.email}</a>
           </p>
           <p className={`${contato} mt-[1mm]`}>
