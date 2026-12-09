@@ -27,8 +27,8 @@ export default function Inicio() {
             Eu conserto as máquinas. Agora quero escrever o que roda nelas.
           </h1>
           <p className="mt-5 max-w-xl text-lg text-suave">
-            Trabalho com suporte técnico desde 2025, estou concluindo o Técnico em Informática e busco
-            minha primeira vaga como desenvolvedor back-end júnior.
+            Sou técnico em Informática, trabalho com suporte desde 2025 e busco minha primeira vaga como
+            desenvolvedor back-end júnior.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a

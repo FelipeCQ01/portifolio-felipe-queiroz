@@ -8,9 +8,9 @@ function formatarTelefone(valor: string | null) {
 
 function Bloco({ titulo, children }: { titulo: string; children: ReactNode }) {
   return (
-    <section className="mt-[5.5mm]">
-      <h2 className="mb-[2mm] break-after-avoid text-[12.5pt] font-bold text-vinho">{titulo}</h2>
-      <div className="space-y-[4mm]">{children}</div>
+    <section className="mt-[3.8mm]">
+      <h2 className="mb-[1.2mm] break-after-avoid text-[12.5pt] font-bold text-vinho">{titulo}</h2>
+      <div className="space-y-[2.6mm]">{children}</div>
     </section>
   )
 }
@@ -44,8 +44,8 @@ export default function Curriculo() {
       </div>
 
       {/* Arial sem kerning: assim os sistemas de RH leem os espaços do PDF corretamente. */}
-      <main className="mx-auto max-w-[210mm] bg-white px-5 py-6 font-[Arial,Helvetica,sans-serif] text-[10.3pt] leading-[1.48] text-cv-texto [font-kerning:none] sm:px-[17mm] sm:py-[15mm] print:max-w-none print:p-0">
-        <header className="border-b-2 border-vinho pb-[4mm]">
+      <main className="mx-auto max-w-[210mm] bg-white px-5 py-6 font-[Arial,Helvetica,sans-serif] text-[10pt] leading-[1.38] text-cv-texto [font-kerning:none] sm:px-[17mm] sm:py-[15mm] print:max-w-none print:p-0">
+        <header className="border-b-2 border-vinho pb-[3mm]">
           <h1 className="text-[23pt] font-bold">{perfil.nome}</h1>
           <p className="mt-[1.5mm] text-[12pt] font-bold text-vinho">{perfil.objetivo} | {perfil.stack.join(', ')}</p>
           <p className={`${contato} mt-[2.5mm]`}>
@@ -75,10 +75,12 @@ export default function Curriculo() {
           <Bloco titulo="Projetos">
             {destaques.map((p) => (
               <article key={p.nome} className="break-inside-avoid">
-                <h3 className="text-[10.8pt] font-bold">{p.nome}</h3>
+                <div className="flex flex-wrap items-baseline justify-between gap-x-[5mm]">
+                  <h3 className="text-[10.8pt] font-bold">{p.nome}{p.status && ` (${p.status.toLowerCase()})`}</h3>
+                  {p.link && <a href={p.link} className="text-cv-suave">{p.link.replace('https://', '')}</a>}
+                </div>
+                <p className="text-cv-suave">{p.tecnologias.join(', ')}</p>
                 <p>{p.descricao}</p>
-                <p>Tecnologias: {p.tecnologias.join(', ')}</p>
-                {p.link && <a href={p.link}>{p.link.replace('https://', '')}</a>}
               </article>
             ))}
           </Bloco>

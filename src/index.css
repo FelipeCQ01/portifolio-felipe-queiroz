@@ -80,4 +80,4 @@
   :focus-visible { @apply rounded-sm outline-3 outline-offset-3 outline-destaque; }
 }
 
-@page { size: A4; margin: 15mm 17mm; }
+@page { size: A4; margin: 13mm 17mm; }

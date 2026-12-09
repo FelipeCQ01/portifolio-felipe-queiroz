@@ -39,6 +39,8 @@ export interface Paralelo {
 
 export interface Projeto {
   nome: string
+  /** Ex.: 'Em desenvolvimento'. Aparece ao lado do nome. */
+  status?: string
   descricao: string
   tecnologias: string[]
   link?: string

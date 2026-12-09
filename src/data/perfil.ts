@@ -5,7 +5,7 @@ import type { Experiencia, Formacao, GrupoDeHabilidades, Paralelo, Perfil, Proje
 export const perfil: Perfil = {
   nome: 'Felipe Costa Queiroz',
   objetivo: 'Desenvolvedor Back-end Júnior',
-  stack: ['PHP', 'MySQL', 'JavaScript'],
+  stack: ['PHP', 'Laravel', 'MySQL'],
   local: 'Santa Teresa, Rio de Janeiro',
   email: 'felipcoqueiroz@gmail.com',
   linkedin: 'linkedin.com/in/felipe-costa-queiroz',
@@ -14,14 +14,14 @@ export const perfil: Perfil = {
   // No currículo, ele entra pelo endereço: /curriculo?tel=21999999999
 
   resumoCurriculo:
-    'Técnico em Informática em formação (conclusão em dez. 2026), com foco em desenvolvimento back-end em PHP e MySQL. Atuo na área de TI desde março de 2025 e fui efetivado como auxiliar técnico após o estágio. Trago da assistência técnica a prática de diagnosticar problemas, priorizar demandas e documentar soluções. Inglês avançado. Busco minha primeira oportunidade como desenvolvedor júnior e pretendo ingressar no ensino superior para seguir carreira na área.',
+    'Técnico em Informática formado pelo Colégio Santo Inácio, com foco em desenvolvimento back-end em PHP, Laravel e MySQL. Atuo na área de TI desde março de 2025 e fui efetivado como auxiliar técnico após o estágio. Trago da assistência técnica a prática de diagnosticar problemas, priorizar demandas e documentar soluções. Busco minha primeira oportunidade como desenvolvedor júnior e pretendo cursar o ensino superior na área.',
 }
 
 export const experiencias: Experiencia[] = [
   {
     cargo: 'Auxiliar técnico',
     empresa: 'Apnetworks',
-    periodo: 'jun. 2026 – atual',
+    periodo: 'mai. 2026 – atual',
     nota: 'Efetivado após o estágio',
     itens: [
       'Faço a triagem de 12 a 18 equipamentos por semana e priorizo os reparos mais urgentes.',
@@ -33,7 +33,7 @@ export const experiencias: Experiencia[] = [
   {
     cargo: 'Estagiário de suporte de informática',
     empresa: 'Apnetworks',
-    periodo: 'mar. 2025 – jun. 2026',
+    periodo: 'mar. 2025 – mai. 2026',
     itens: [
       'Abri e acompanhei tickets de suporte técnico.',
       'Dei suporte a sistemas Windows e Linux, com instalação, configuração e atualização de software.',
@@ -58,13 +58,14 @@ export const formacao: Formacao = {
 }
 
 export const habilidades: GrupoDeHabilidades[] = [
-  { grupo: 'Linguagens', itens: ['PHP', 'JavaScript', 'SQL'], dev: true },
+  { grupo: 'Linguagens', itens: ['PHP', 'JavaScript', 'SQL', 'HTML', 'CSS'], dev: true },
+  { grupo: 'Frameworks', itens: ['Laravel', 'Bootstrap'], dev: true },
   { grupo: 'Banco de dados', itens: ['MySQL'], dev: true },
   { grupo: 'Ferramentas', itens: ['Git', 'Pacote Office'], dev: true },
   { grupo: 'Sistemas', itens: ['Windows', 'Linux'] },
   {
     grupo: 'Infraestrutura',
-    itens: ['Diagnóstico de hardware e software', 'backup de dados', 'redes (básico)', 'segurança da informação (básico)'],
+    itens: ['Diagnóstico de hardware e software', 'backup', 'redes (básico)', 'segurança da informação (básico)'],
   },
   { grupo: 'Idiomas', itens: ['Inglês avançado'] },
 ]
@@ -87,6 +88,24 @@ export const paralelos: Paralelo[] = [
 // Para adicionar um projeto, copie um bloco { ... } e troque os dados.
 // Com noCurriculo: true, ele também aparece no currículo.
 export const projetos: Projeto[] = [
+  {
+    nome: 'Oficina Mecânica',
+    status: 'Em desenvolvimento',
+    descricao:
+      'Sistema web para gestão de oficinas, iniciado no curso técnico. Tem cadastro completo de mecânicos (CRUD), com validação e arquitetura MVC, e banco já modelado para os próximos módulos: carros e serviços.',
+    tecnologias: ['PHP', 'Laravel', 'MySQL', 'Blade', 'Bootstrap'],
+    link: 'https://github.com/FelipeCQ01/oficina-mecanica-laravel',
+    noCurriculo: true,
+  },
+  {
+    nome: 'StudyMind ENEM',
+    status: 'Protótipo',
+    descricao:
+      'Assistente de estudos para o ENEM criado no Google NotebookLM. Uma cadeia de dez prompts usa fontes oficiais e o desempenho do estudante para definir prioridades, montar sessões de estudo e analisar erros.',
+    tecnologias: ['Google NotebookLM', 'Engenharia de prompts', 'Markdown'],
+    link: 'https://github.com/FelipeCQ01/studymind-enem',
+    noCurriculo: true,
+  },
   {
     nome: 'Este portfólio',
     descricao:

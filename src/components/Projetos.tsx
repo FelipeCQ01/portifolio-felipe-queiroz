@@ -8,7 +8,12 @@ export default function Projetos() {
       <div className="space-y-4">
         {projetos.map((p) => (
           <article key={p.nome} className="space-y-3 rounded-2xl bg-superficie p-6 md:p-8">
-            <h3 className="font-titulo text-[1.375rem] font-semibold">{p.nome}</h3>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <h3 className="font-titulo text-[1.375rem] font-semibold">{p.nome}</h3>
+              {p.status && (
+                <span className="rounded-full bg-tom-amarelo px-3 py-0.5 text-[0.9375rem] font-semibold">{p.status}</span>
+              )}
+            </div>
             <p>{p.descricao}</p>
             <Etiquetas itens={p.tecnologias} />
             {p.link && (

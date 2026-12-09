@@ -7,7 +7,7 @@ export default function Formacao() {
       <h3 className="font-titulo text-[1.375rem] font-semibold">{formacao.curso}</h3>
       <p className="text-suave">{formacao.instituicao}, {formacao.periodo}</p>
       <p className="mt-3">{formacao.foco}. Disciplinas: {formacao.disciplinas.join(', ').toLowerCase()}.</p>
-      <p className="mt-3">Depois do técnico, pretendo entrar na faculdade para seguir carreira em desenvolvimento.</p>
+      <p className="mt-3">Meu próximo passo nos estudos é entrar na faculdade para seguir carreira em desenvolvimento.</p>
     </Secao>
   )
 }
