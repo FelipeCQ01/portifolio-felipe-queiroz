@@ -10,6 +10,7 @@ export const perfil: Perfil = {
   email: 'felipcoqueiroz@gmail.com',
   linkedin: 'linkedin.com/in/felipe-costa-queiroz',
   github: 'github.com/FelipeCQ01',
+  site: 'felipe-queiroz-dev.vercel.app',
   // O telefone fica de fora de propósito: este arquivo vai para o GitHub.
   // No currículo, ele entra pelo endereço: /curriculo?tel=21999999999
 
@@ -109,8 +110,8 @@ export const projetos: Projeto[] = [
   {
     nome: 'Este portfólio',
     descricao:
-      'Site em React e TypeScript, estilizado com Tailwind CSS, empacotado em uma imagem Docker e servido pelo Nginx. O currículo é gerado a partir dos mesmos dados da página.',
-    tecnologias: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Docker', 'Nginx'],
+      'Site em React e TypeScript, estilizado com Tailwind CSS e publicado na Vercel. Também roda em Docker, com Nginx. O currículo é gerado a partir dos mesmos dados da página.',
+    tecnologias: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Docker', 'Vercel'],
     link: 'https://github.com/FelipeCQ01/portifolio-felipe-queiroz',
     noCurriculo: false,
   },

@@ -6,6 +6,7 @@ export interface Perfil {
   email: string
   linkedin: string
   github: string
+  site: string
   resumoCurriculo: string
 }
 

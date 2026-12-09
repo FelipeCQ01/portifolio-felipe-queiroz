@@ -56,6 +56,7 @@ export default function Curriculo() {
           <p className={`${contato} mt-[1mm]`}>
             <a href={`https://www.${perfil.linkedin}`}>{perfil.linkedin}</a>
             <a href={`https://${perfil.github}`}>{perfil.github}</a>
+            <a href={`https://${perfil.site}`}>{perfil.site}</a>
           </p>
         </header>
 
