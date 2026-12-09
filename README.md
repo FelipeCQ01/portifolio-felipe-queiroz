@@ -38,13 +38,13 @@ A versão para enviar a vagas, com telefone, sai de `/curriculo?telefone`. Não 
 
 ## Telefone
 
-O número não fica no código. Para o WhatsApp aparecer no site, crie um arquivo `.env` na raiz do projeto:
+O número não fica no código nem no site publicado. Ele só é usado no computador, para gerar o currículo com telefone. Para isso, crie um arquivo `.env` na raiz do projeto:
 
 ```env
 VITE_TELEFONE="+55 (21) 90000-0000"
 ```
 
-Na Vercel, a mesma variável fica em **Settings > Environment Variables**. Sem ela, o site funciona, mas não mostra o WhatsApp.
+Não cadastre essa variável na Vercel: o valor iria para o código do site e ficaria visível para qualquer visitante. Sem ela, o site funciona e não mostra o WhatsApp.
 
 ## Publicação
 

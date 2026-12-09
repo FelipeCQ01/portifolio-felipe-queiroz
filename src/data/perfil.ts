@@ -9,7 +9,7 @@ export const perfil: Perfil = {
   local: 'Santa Teresa, Rio de Janeiro',
   email: 'felipcoqueiroz@gmail.com',
   // O número não fica no código, porque este repositório é público.
-  // Ele vem do arquivo .env no computador e das configurações do projeto na Vercel.
+  // Ele vem do arquivo .env no computador. Sem ele, como no site publicado, o WhatsApp não aparece.
   telefone: import.meta.env.VITE_TELEFONE,
   linkedin: 'linkedin.com/in/felipe-costa-queiroz',
   github: 'github.com/FelipeCQ01',
