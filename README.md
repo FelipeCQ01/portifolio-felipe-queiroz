@@ -1,6 +1,6 @@
 # Portfólio de Felipe Costa Queiroz
 
-Site em React (Vite), servido pelo Nginx dentro de um container Docker.
+Site em React, TypeScript e Tailwind CSS (Vite), servido pelo Nginx dentro de um container Docker.
 
 ## Rodar
 
@@ -24,11 +24,11 @@ A imagem é uma cópia do código no momento do build. Depois de mudar algo, rod
 
 ## Editar o conteúdo
 
-Os dados do site e do currículo ficam em `src/data/perfil.js`. Alguns textos de apresentação ficam nos arquivos de `src/components`.
+Os dados do site e do currículo ficam em `src/data/perfil.ts`. Alguns textos de apresentação ficam nos arquivos de `src/components`.
 
 ## Atualizar o currículo em PDF
 
-1. Edite `src/data/perfil.js` e rode `docker compose up -d --build`.
+1. Edite `src/data/perfil.ts` e rode `docker compose up -d --build`.
 2. Abra http://localhost:8080/curriculo e clique em **Salvar em PDF**.
 3. Salve como `public/curriculo-felipe-queiroz.pdf` e rode o build de novo.
 

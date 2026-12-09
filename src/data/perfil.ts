@@ -1,6 +1,8 @@
+import type { Experiencia, Formacao, GrupoDeHabilidades, Paralelo, Perfil, Projeto } from '../types'
+
 // Todo o conteúdo do site E do currículo (/curriculo) sai deste arquivo.
 
-export const perfil = {
+export const perfil: Perfil = {
   nome: 'Felipe Costa Queiroz',
   objetivo: 'Desenvolvedor Back-end Júnior',
   stack: ['PHP', 'MySQL', 'JavaScript'],
@@ -15,7 +17,7 @@ export const perfil = {
     'Técnico em Informática em formação (conclusão em dez. 2026), com foco em desenvolvimento back-end em PHP e MySQL. Atuo na área de TI desde março de 2025 e fui efetivado como auxiliar técnico após o estágio. Trago da assistência técnica a prática de diagnosticar problemas, priorizar demandas e documentar soluções. Inglês avançado. Busco minha primeira oportunidade como desenvolvedor júnior e pretendo ingressar no ensino superior para seguir carreira na área.',
 }
 
-export const experiencias = [
+export const experiencias: Experiencia[] = [
   {
     cargo: 'Auxiliar técnico',
     empresa: 'Apnetworks',
@@ -40,7 +42,7 @@ export const experiencias = [
   },
 ]
 
-export const formacao = {
+export const formacao: Formacao = {
   curso: 'Técnico em Informática',
   foco: 'Foco em programação',
   instituicao: 'Colégio Santo Inácio, Rio de Janeiro',
@@ -55,10 +57,10 @@ export const formacao = {
   ],
 }
 
-export const habilidades = [
-  { grupo: 'Linguagens', itens: ['PHP', 'JavaScript', 'SQL'] },
-  { grupo: 'Banco de dados', itens: ['MySQL'] },
-  { grupo: 'Ferramentas', itens: ['Git', 'Pacote Office'] },
+export const habilidades: GrupoDeHabilidades[] = [
+  { grupo: 'Linguagens', itens: ['PHP', 'JavaScript', 'SQL'], dev: true },
+  { grupo: 'Banco de dados', itens: ['MySQL'], dev: true },
+  { grupo: 'Ferramentas', itens: ['Git', 'Pacote Office'], dev: true },
   { grupo: 'Sistemas', itens: ['Windows', 'Linux'] },
   {
     grupo: 'Infraestrutura',
@@ -67,7 +69,7 @@ export const habilidades = [
   { grupo: 'Idiomas', itens: ['Inglês avançado'] },
 ]
 
-export const paralelos = [
+export const paralelos: Paralelo[] = [
   {
     bancada: 'Triagem de equipamentos',
     codigo: 'Entender o que é urgente antes de sair resolvendo.',
@@ -84,12 +86,12 @@ export const paralelos = [
 
 // Para adicionar um projeto, copie um bloco { ... } e troque os dados.
 // Com noCurriculo: true, ele também aparece no currículo.
-export const projetos = [
+export const projetos: Projeto[] = [
   {
     nome: 'Este portfólio',
     descricao:
-      'Site em React, empacotado em uma imagem Docker e servido pelo Nginx. O currículo é gerado a partir dos mesmos dados da página.',
-    tecnologias: ['React', 'Vite', 'Docker', 'Nginx'],
+      'Site em React e TypeScript, estilizado com Tailwind CSS, empacotado em uma imagem Docker e servido pelo Nginx. O currículo é gerado a partir dos mesmos dados da página.',
+    tecnologias: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Docker', 'Nginx'],
     link: 'https://github.com/FelipeCQ01/portifolio-felipe-queiroz',
     noCurriculo: false,
   },
